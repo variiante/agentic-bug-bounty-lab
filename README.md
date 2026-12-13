@@ -8,6 +8,10 @@ Repo ini **bukan** tempat menyimpan temuan privat, kredensial, catatan target,
 atau report yang belum dipublikasikan. Isinya hanya metodologi umum, daftar
 tools, dan template yang aman dibagikan.
 
+Sebagian besar tools, skill, dan referensi yang akan disebut di repo ini
+**bukan buatan kami** — kami hanya mengumpulkan, mengelompokkan, dan mencatat
+cara kami memakainya. Kredit sepenuhnya milik pembuat aslinya.
+
 ## Fokus riset
 
 - **Web & API** — autentikasi, otorisasi (IDOR/BOLA), business logic,
@@ -72,8 +76,14 @@ Repo ini dibangun bertahap, satu topik per push:
 - Alamat wallet, email pribadi, dan data identitas lain
 - Payload yang ditujukan ke target tertentu
 
-## Disclaimer
+## Kredit & atribusi
 
-Semua teknik di repo ini hanya untuk pengujian yang **diizinkan secara
-tertulis** — program bug bounty, lab sendiri, atau sistem milik sendiri.
-Jangan gunakan untuk mengakses sistem tanpa izin.
+Tools, skill/playbook, dataset, dan referensi yang dikumpulkan di repo ini
+adalah karya orang lain. Kami tidak mengklaim kepemilikan atas karya-karya
+tersebut — hak cipta dan lisensinya tetap milik pembuat/maintainer aslinya,
+dan setiap topik akan mencantumkan sumber aslinya supaya kreditnya jelas.
+
+Yang berasal dari kami hanya kurasi, pengelompokan, catatan workflow, dan
+template di repo ini. Kalau kamu pembuat salah satu tools/referensi yang
+disebut dan merasa kredit atau penyebutannya kurang tepat, silakan buka
+issue — akan kami perbaiki.
