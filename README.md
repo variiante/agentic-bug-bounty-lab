@@ -65,7 +65,7 @@ Repo ini dibangun bertahap, satu topik per push:
 
 - [x] Overview & prinsip kerja
 - [x] [Sumber & atribusi](docs/sources.md)
-- [ ] Workflow hunt
+- [x] [Workflow hunt](docs/workflow.md)
 - [ ] Tools recon & audit
 - [ ] Skills / playbook per kelas bug
 - [ ] Standar reporting & template
