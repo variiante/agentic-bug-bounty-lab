@@ -1,0 +1,13 @@
+# Hasil recon & catatan target tidak pernah masuk repo publik
+recon-*/
+*.txt
+!templates/*.md
+.env
+*.env.*
+*token*
+*secret*
+*credential*
+*.key
+*.pem
+evidence/
+findings/

@@ -1,0 +1,79 @@
+# Agentic Bug Bounty Lab
+
+Catatan garis besar tentang workflow riset keamanan / bug bounty yang kami
+kerjakan: manusia menentukan target dan keputusan akhir, AI agent membantu
+riset, pemetaan, audit kode, pembuktian temuan, dan penulisan report.
+
+Repo ini **bukan** tempat menyimpan temuan privat, kredensial, catatan target,
+atau report yang belum dipublikasikan. Isinya hanya metodologi umum, daftar
+tools, dan template yang aman dibagikan.
+
+## Fokus riset
+
+- **Web & API** — autentikasi, otorisasi (IDOR/BOLA), business logic,
+  GraphQL, JWT/OAuth, upload, SSRF, XSS, dan kelas bug web umum lainnya.
+- **Web3 / smart contract** — audit kode lokal, fork test, simulasi transaksi,
+  akuntansi vault/staking, oracle, dan binding antar-akun/aset.
+- **Mobile & client** — analisis statis aplikasi, API yang dipakai client,
+  penyimpanan kredensial lokal, dan reverse engineering dasar.
+- **Cloud & CI/CD** — miskonfigurasi, kebocoran secret, dan permukaan
+  deployment yang memang masuk scope program.
+- **AI / LLM features** — prompt injection, tool misuse, dan kebocoran data
+  pada fitur AI yang diizinkan untuk diuji.
+
+## Prinsip kerja
+
+1. **Scope dulu, baru sentuh target.** Baca policy, scope, exclusions, dan
+   batasan testing sebelum recon. Bug valid di luar scope = tidak bernilai.
+2. **Buktikan dulu, baru report.** Setiap temuan divalidasi dengan PoC lokal,
+   fork test, atau simulasi — bukan output mentah dari AI/scanner.
+3. **Akun sendiri saja.** Pengujian autentikasi memakai akun dummy milik
+   sendiri (attacker/victim sama-sama akun sendiri).
+4. **Jangan sentuh data orang lain.** Tidak mengakses, mengubah, atau
+   mengekstrak data pengguna nyata. Bukti cukup secukupnya.
+5. **Hormati batas program.** Rate limit, header khusus, larangan DoS /
+   brute force / social engineering, dan aturan lain dari program diikuti.
+6. **Severity jujur.** Sampaikan prasyarat dan batasan temuan apa adanya,
+   jangan mengklaim dampak yang belum terukur.
+7. **Keputusan akhir di manusia.** Target, submission, dan komunikasi dengan
+   program selalu atas persetujuan pemilik akun.
+
+## Workflow ringkas
+
+```text
+Pilih program
+  -> baca policy / scope / exclusions
+  -> nilai akses: bisa daftar akun sendiri? permukaan segar/unaudited?
+  -> recon & pemetaan permukaan (sesuai scope)
+  -> hipotesis bug per kelas kerentanan
+  -> buktikan: PoC lokal / fork / simulasi
+  -> triage: duplikat? known issue? dampak nyata?
+  -> tulis report + evidence yang sudah diredaksi
+  -> submit atas persetujuan manusia
+  -> tunggu triage, jawab pertanyaan, retest bila diminta
+```
+
+## Roadmap topik
+
+Repo ini dibangun bertahap, satu topik per push:
+
+- [x] Overview & prinsip kerja
+- [ ] Workflow hunt
+- [ ] Tools recon & audit
+- [ ] Skills / playbook per kelas bug
+- [ ] Standar reporting & template
+- [ ] Contoh pipeline recon
+
+## Yang sengaja tidak ada di sini
+
+- Nama target yang sedang di-hunt dan catatan per target
+- Temuan, PoC, atau report yang belum dipublikasikan program
+- Token, API key, password, seed phrase, private key, cookie/session
+- Alamat wallet, email pribadi, dan data identitas lain
+- Payload yang ditujukan ke target tertentu
+
+## Disclaimer
+
+Semua teknik di repo ini hanya untuk pengujian yang **diizinkan secara
+tertulis** — program bug bounty, lab sendiri, atau sistem milik sendiri.
+Jangan gunakan untuk mengakses sistem tanpa izin.
