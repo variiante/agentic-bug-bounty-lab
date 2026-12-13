@@ -64,6 +64,7 @@ Pilih program
 Repo ini dibangun bertahap, satu topik per push:
 
 - [x] Overview & prinsip kerja
+- [x] [Sumber & atribusi](docs/sources.md)
 - [ ] Workflow hunt
 - [ ] Tools recon & audit
 - [ ] Skills / playbook per kelas bug
