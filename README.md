@@ -8,9 +8,11 @@ Repo ini **bukan** tempat menyimpan temuan privat, kredensial, catatan target,
 atau report yang belum dipublikasikan. Isinya hanya metodologi umum, daftar
 tools, dan template yang aman dibagikan.
 
-Sebagian besar tools, skill, dan referensi yang akan disebut di repo ini
-**bukan buatan kami** — kami hanya mengumpulkan, mengelompokkan, dan mencatat
-cara kami memakainya. Kredit sepenuhnya milik pembuat aslinya.
+Tools, skill, dan referensi yang akan disebut di repo ini sebagian besar
+**bukan buatan kami** — kami mengumpulkan, mengelompokkan, dan mencatat cara
+kami memakainya, dan kreditnya milik pembuat aslinya. Yang memang dari kami,
+atau yang sudah kami adaptasi/improve, akan diberi keterangan sebagai
+demikian. Lihat [Kredit & atribusi](#kredit--atribusi).
 
 ## Fokus riset
 
@@ -78,12 +80,20 @@ Repo ini dibangun bertahap, satu topik per push:
 
 ## Kredit & atribusi
 
-Tools, skill/playbook, dataset, dan referensi yang dikumpulkan di repo ini
-adalah karya orang lain. Kami tidak mengklaim kepemilikan atas karya-karya
-tersebut — hak cipta dan lisensinya tetap milik pembuat/maintainer aslinya,
-dan setiap topik akan mencantumkan sumber aslinya supaya kreditnya jelas.
+Asal-usul tiap item di repo ini ditulis apa adanya, dengan tiga label:
 
-Yang berasal dari kami hanya kurasi, pengelompokan, catatan workflow, dan
-template di repo ini. Kalau kamu pembuat salah satu tools/referensi yang
-disebut dan merasa kredit atau penyebutannya kurang tepat, silakan buka
-issue — akan kami perbaiki.
+- **[Orang lain]** — karya pihak lain yang kami kumpulkan/pakai, misalnya
+  tools, skill/playbook, dan dataset. Sumber aslinya dicantumkan; hak cipta
+  dan lisensinya tetap milik pembuat/maintainer-nya, bukan kami.
+- **[Dari kami]** — kami tulis/buat sendiri, misalnya prinsip kerja,
+  susunan workflow, template, dan catatan kurasi di repo ini.
+- **[Adaptasi/improve]** — berangkat dari karya orang lain lalu kami ubah,
+  misalnya pipeline contoh dan penamaan ulang lokal. Sumber aslinya dan apa
+  yang kami ubah sama-sama diberi keterangan.
+
+README ini sendiri **[Dari kami]**, kecuali tools/skill/dataset yang disebut
+di dalamnya adalah **[Orang lain]** dan akan dirinci sumbernya di topik
+masing-masing.
+
+Kalau kamu pembuat salah satu tools/referensi yang disebut dan merasa kredit
+atau penyebutannya kurang tepat, silakan buka issue — akan kami perbaiki.
