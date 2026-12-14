@@ -68,7 +68,7 @@ Repo ini dibangun bertahap, satu topik per push:
 - [x] [Workflow hunt](docs/workflow.md)
 - [x] [Tools recon & audit](docs/tools.md)
 - [x] [Skills / playbook per kelas bug](docs/skills.md)
-- [ ] Standar reporting & template
+- [x] [Standar reporting & template](docs/reporting.md)
 - [ ] Contoh pipeline recon
 
 ## Yang sengaja tidak ada di sini
