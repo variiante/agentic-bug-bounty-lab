@@ -67,7 +67,7 @@ Repo ini dibangun bertahap, satu topik per push:
 - [x] [Sumber & atribusi](docs/sources.md)
 - [x] [Workflow hunt](docs/workflow.md)
 - [x] [Tools recon & audit](docs/tools.md)
-- [ ] Skills / playbook per kelas bug
+- [x] [Skills / playbook per kelas bug](docs/skills.md)
 - [ ] Standar reporting & template
 - [ ] Contoh pipeline recon
 
