@@ -80,7 +80,8 @@ gau --subs target.com | anew urls.txt
 nuclei -l live.txt -s medium,high,critical -o findings.txt
 ```
 
-Versi script-nya diterbitkan sebagai topik tersendiri di roadmap.
+Versi script-nya ada di [scripts/recon-pipeline.sh](../scripts/recon-pipeline.sh),
+lengkap dengan pengaman konfirmasi scope sebelum jalan.
 
 ## Tabel sumber terverifikasi
 

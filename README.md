@@ -69,7 +69,7 @@ Repo ini dibangun bertahap, satu topik per push:
 - [x] [Tools recon & audit](docs/tools.md)
 - [x] [Skills / playbook per kelas bug](docs/skills.md)
 - [x] [Standar reporting & template](docs/reporting.md)
-- [ ] Contoh pipeline recon
+- [x] [Contoh pipeline recon](scripts/recon-pipeline.sh)
 
 ## Yang sengaja tidak ada di sini
 
