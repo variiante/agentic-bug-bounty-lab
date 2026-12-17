@@ -98,3 +98,9 @@ masing-masing.
 
 Kalau kamu pembuat salah satu tools/referensi yang disebut dan merasa kredit
 atau penyebutannya kurang tepat, silakan buka issue — akan kami perbaiki.
+
+## Lisensi
+
+Konten **[Dari kami]** di repo ini dilisensikan di bawah [MIT License](LICENSE).
+Tools, skill, dataset, dan referensi **[Orang lain]** tetap tunduk pada
+lisensi pembuat aslinya masing-masing — lihat [docs/sources.md](docs/sources.md).
