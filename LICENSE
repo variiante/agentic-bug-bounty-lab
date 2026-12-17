@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Catatan atribusi: lisensi MIT di atas berlaku untuk konten [Dari kami] di
-repo ini (dokumentasi, template, dan script contoh yang kami tulis).
-Tools, skill, dataset, dan referensi [Orang lain] yang disebut di repo ini
-tetap tunduk pada lisensi pembuat aslinya masing-masing — lihat
-docs/sources.md. Konten [Adaptasi/improve] tunduk pada lisensi sumber
-aslinya untuk bagian yang berasal dari sumber tersebut.
